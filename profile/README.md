@@ -64,6 +64,8 @@ The same `POST /v1/tasks` shape works for every media model — swap `model` and
 | Image prompt gallery | [awesome-gpt-image-2-prompts](https://github.com/HiAPIAI/awesome-gpt-image-2-prompts) | 118 output-backed GPT Image 2 recipes you can copy and adapt |
 | Video prompt gallery | [awesome-seedance-2-0-prompts](https://github.com/HiAPIAI/awesome-seedance-2-0-prompts) | 163 Seedance 2.0 video recipes across product, social, cinematic, and image-to-video |
 | Realistic video prompts | [realistic-video-prompting](https://github.com/HiAPIAI/realistic-video-prompting) | Model-agnostic phone, DV, VHS, Super 8, GoPro, CCTV, documentary, and anti-AI prompt preflight |
+| Official SDKs | [Python](https://github.com/HiAPIAI/hiapi-python) · [Node.js](https://github.com/HiAPIAI/hiapi-node) · [Go](https://github.com/HiAPIAI/hiapi-go) · [Java](https://github.com/HiAPIAI/hiapi-java) | Zero-dependency clients for the unified async task API (`/v1/tasks`) |
+| Workflow plugins | [ComfyUI](https://github.com/HiAPIAI/hiapi-comfyui) · [Dify](https://github.com/HiAPIAI/hiapi-dify-plugin) · [n8n](https://github.com/HiAPIAI/n8n-nodes-hiapi) | Drop-in nodes and plugins for visual AI pipelines |
 | API docs & SDKs | [hiapi.ai/en/docs](https://hiapi.ai/en/docs?utm_source=github&utm_medium=org-profile&utm_campaign=hiapi-org) | Model parameters, unified async API, pricing, and Node/Python/Go/Java SDK guides |
 
 ---
@@ -155,6 +157,8 @@ curl -X POST https://api.hiapi.ai/v1/tasks \
 | 图片提示词库 | [awesome-gpt-image-2-prompts](https://github.com/HiAPIAI/awesome-gpt-image-2-prompts) | 118 条带真实效果图的 GPT Image 2 配方，可直接复制改写 |
 | 视频提示词库 | [awesome-seedance-2-0-prompts](https://github.com/HiAPIAI/awesome-seedance-2-0-prompts) | 163 条 Seedance 2.0 配方，涵盖产品、社媒、电影感与图生视频 |
 | 真实感视频提示词 | [realistic-video-prompting](https://github.com/HiAPIAI/realistic-video-prompting) | 面向所有视频模型的手机、DV、VHS、Super 8、GoPro、监控、纪录片与去 AI 感提示词核对 |
+| 官方 SDK | [Python](https://github.com/HiAPIAI/hiapi-python) · [Node.js](https://github.com/HiAPIAI/hiapi-node) · [Go](https://github.com/HiAPIAI/hiapi-go) · [Java](https://github.com/HiAPIAI/hiapi-java) | 统一异步任务接口（`/v1/tasks`）零依赖客户端 |
+| 工作流插件 | [ComfyUI](https://github.com/HiAPIAI/hiapi-comfyui) · [Dify](https://github.com/HiAPIAI/hiapi-dify-plugin) · [n8n](https://github.com/HiAPIAI/n8n-nodes-hiapi) | 可视化 AI 编排节点与工具插件 |
 | API 文档与 SDK | [hiapi.ai/zh/docs](https://hiapi.ai/zh/docs?utm_source=github&utm_medium=org-profile&utm_campaign=hiapi-org) | 模型参数、统一异步接口、价格与 Node/Python/Go/Java SDK 接入指南 |
 
 ### 在 AI Agent 中使用

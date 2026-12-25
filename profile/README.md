@@ -8,7 +8,7 @@ HiAPI is an AI API platform for developers and AI Agents. Use one key (or OAuth 
 
 > **HiAPI Matrix:** 🤖 [Remote MCP](https://github.com/HiAPIAI/hiapi-mcp) · 🔌 [n8n Node](https://github.com/HiAPIAI/n8n-nodes-hiapi) · 🛠️ [Agent Skills](https://github.com/HiAPIAI/hiapi-skills) · 🎬 [Opus 5.5 Video Styles](https://github.com/HiAPIAI/awesome-opus-5-5-video-styles) · 📦 [AI Video Workflows](https://github.com/HiAPIAI/awesome-ai-video-workflows) · ✨ [Awesome GPT-6.3](https://github.com/HiAPIAI/awesome-gpt-6.3) · 🪂 [Skydive Tapes](https://github.com/HiAPIAI/skydive-tapes) · 📖 [API Docs](https://hiapi.ai/en/docs?utm_source=github&utm_medium=org-profile&utm_campaign=hiapi-org)
 
-**Latest:** 🔌 [n8n-nodes-hiapi](https://github.com/HiAPIAI/n8n-nodes-hiapi) — zero-dependency n8n community node (`npm i n8n-nodes-hiapi`, n8n Cloud verified) for 150+ image/video/audio/3D models via one async API with 4 import-ready examples · 🪂 [skydive-tapes](https://github.com/HiAPIAI/skydive-tapes) — 40 curated OpenAI Skydive clips (6 official demos, 24 dev tests, 10 confirmed fails) with interactive dark-mode gallery · ✨ [awesome-gpt-6.3](https://github.com/HiAPIAI/awesome-gpt-6.3) — Dec 16–24 GPT-6.3 Astra challenge & prompt collection (US$10 credits for featured entries, +US$50 for top 3) · 🤖 [hiapi-mcp](https://github.com/HiAPIAI/hiapi-mcp) — Remote MCP (`https://mcp.hiapi.sh/mcp`) with browser OAuth 2.1 for 150+ models · 🛠️ [hiapi-skills](https://github.com/HiAPIAI/hiapi-skills) — 8 bundled AI Agent skills in one install (`npx skills add HiAPIAI/hiapi-skills`) · 🎬 [awesome-opus-5-5-video-styles](https://github.com/HiAPIAI/awesome-opus-5-5-video-styles) — 425 Opus 5.5 video prompts across 12 visual styles · 📦 [awesome-ai-video-workflows](https://github.com/HiAPIAI/awesome-ai-video-workflows) — product, UGC, and ad video workflows.
+**Latest:** 🔌 [n8n-nodes-hiapi](https://github.com/HiAPIAI/n8n-nodes-hiapi) — zero-dependency n8n community node (`npm i n8n-nodes-hiapi`, n8n Cloud verified) for 150+ image/video/audio/3D models via one async API with 4 import-ready examples · 🪂 [skydive-tapes](https://github.com/HiAPIAI/skydive-tapes) — 40 curated OpenAI Skydive clips (6 official demos, 24 dev tests, 10 confirmed fails) with interactive dark-mode gallery · ✨ [awesome-gpt-6.3](https://github.com/HiAPIAI/awesome-gpt-6.3) — curated GPT-6.3 Astra real-world cases, prompts, and reproductions · 🤖 [hiapi-mcp](https://github.com/HiAPIAI/hiapi-mcp) — Remote MCP (`https://mcp.hiapi.sh/mcp`) with browser OAuth 2.1 for 150+ models · 🛠️ [hiapi-skills](https://github.com/HiAPIAI/hiapi-skills) — 8 bundled AI Agent skills in one install (`npx skills add HiAPIAI/hiapi-skills`) · 🎬 [awesome-opus-5-5-video-styles](https://github.com/HiAPIAI/awesome-opus-5-5-video-styles) — 425 Opus 5.5 video prompts across 12 visual styles · 📦 [awesome-ai-video-workflows](https://github.com/HiAPIAI/awesome-ai-video-workflows) — product, UGC, and ad video workflows.
 
 ---
 
@@ -17,7 +17,7 @@ HiAPI is an AI API platform for developers and AI Agents. Use one key (or OAuth 
 Every media model runs on one contract — the [Unified Async API](https://hiapi.ai/en/docs/api-guides/media-generation?utm_source=github&utm_medium=org-profile&utm_campaign=hiapi-org). Create a task:
 
 ```bash
-curl -X POST https://api.hiapi.ai/v1/tasks \
+curl -X POST https://api.hiapi.sh/v1/tasks \
   -H "Authorization: Bearer $HIAPI_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
@@ -33,7 +33,7 @@ curl -X POST https://api.hiapi.ai/v1/tasks \
 It returns `data.taskId`. Poll until the task succeeds:
 
 ```bash
-curl https://api.hiapi.ai/v1/tasks/{taskId} \
+curl https://api.hiapi.sh/v1/tasks/{taskId} \
   -H "Authorization: Bearer $HIAPI_API_KEY"
 ```
 
@@ -60,7 +60,7 @@ The same `POST /v1/tasks` shape works for every media model — swap `model` and
 | Agent Skills | [hiapi-skills](https://github.com/HiAPIAI/hiapi-skills) | 8 bundled core skills (`npx skills add HiAPIAI/hiapi-skills`) + full HiAPI skills directory |
 | Opus 5.5 video styles | [awesome-opus-5-5-video-styles](https://github.com/HiAPIAI/awesome-opus-5-5-video-styles) | 425 Claude Opus 5.5 video prompts sorted into 12 copy-ready visual styles |
 | AI product video workflows | [awesome-ai-video-workflows](https://github.com/HiAPIAI/awesome-ai-video-workflows) | Turn product images into ecommerce video ads, UGC ads, launch videos, Reels & Shorts |
-| GPT-6.3 Astra showcase | [awesome-gpt-6.3](https://github.com/HiAPIAI/awesome-gpt-6.3) | Dec 16–24 GPT-6.3 Astra challenge, real-world demos, prompts, and reproductions |
+| GPT-6.3 Astra showcase | [awesome-gpt-6.3](https://github.com/HiAPIAI/awesome-gpt-6.3) | Curated GPT-6.3 Astra real-world demos, prompts, and reproductions |
 | OpenAI Skydive archive | [skydive-tapes](https://github.com/HiAPIAI/skydive-tapes) | 40 verified Skydive sessions (demos, Excel/Blender/Premiere/QA tests & confirmed fails) |
 | Image prompt gallery | [awesome-gpt-image-2-prompts](https://github.com/HiAPIAI/awesome-gpt-image-2-prompts) | 118 output-backed GPT Image 2 recipes you can copy and adapt |
 | Video prompt gallery | [awesome-seedance-2-0-prompts](https://github.com/HiAPIAI/awesome-seedance-2-0-prompts) | 163 Seedance 2.0 video recipes across product, social, cinematic, and image-to-video |
@@ -130,7 +130,7 @@ HiAPI 是面向开发者和 AI Agent 的 AI API 平台。一个密钥（或通�
 所有媒体模型都走同一套[统一异步接口](https://hiapi.ai/zh/docs/api-guides/media-generation?utm_source=github&utm_medium=org-profile&utm_campaign=hiapi-org)。创建任务：
 
 ```bash
-curl -X POST https://api.hiapi.ai/v1/tasks \
+curl -X POST https://api.hiapi.sh/v1/tasks \
   -H "Authorization: Bearer $HIAPI_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
